@@ -15,7 +15,12 @@
                 header('Location: sair.php');
                 exit();
         } else {
-            echo '
+            echo '<form method="post" action="buscarProdutos.php">
+            <label>Digite o nome do Produto: </label>
+            <input type="text" name="nomeProduto" size="20"><br>
+            <input type="submit" value="BUSCAR">
+        </form>';
+            echo '<br>
             <span class="corBranca">PRODUTOS CADASTRADOS</span>
             ';
             echo '<br>';
@@ -24,6 +29,7 @@
                         <th>Nome</th>
                         <th>Quantidade Atual</th>
                         <th>Estoque Mínimo</th>
+                        <th>Ações</th>
                     </tr>';
             $hostname = "127.0.0.1";
             $user = "root";
@@ -43,6 +49,20 @@
                 echo '<td>'.$row[1].'</td>';
                 echo '<td>'.$row[2].'</td>';
                 echo '<td>'.$row[3].'</td>';
+                echo '<td>
+                <form method="post" action="editarProduto.php"> 
+                <input type="hidden" name="idProduto" value="'.$row[0].'">
+                <input type="hidden" name="nomeProduto" value="'.$row[1].'">
+                <input type="hidden" name="quantidadeProduto" value="'.$row[2].'">
+                <input type="hidden" name="estoqueMinProduto" value="'.$row[3].'">
+                <input type="submit" value="EDITAR">
+                </form>
+                <br>
+                <form method="post" action="excluirProduto.php" onsubmit="return confirm(\'Deseja excluir '.$row[1].' do sistema?\')">
+                <input type="hidden" name="idProduto" value="'.$row[0].'">
+                <input type="submit" value="EXCLUIR">
+                </form>
+                </td>';
                 echo '</tr>';
             
             }
@@ -65,5 +85,6 @@
     </form>
     
     <br>
+    <a href='site.php' class='botao'>Voltar</a>
 </body>
 </html>
