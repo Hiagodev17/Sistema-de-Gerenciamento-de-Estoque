@@ -1,3 +1,4 @@
+<link rel="stylesheet" href="style.css">
 <?php
 
 $hostname = "127.0.0.1";

@@ -1,6 +1,7 @@
 <html>
     <head>
         <title>.: Meu lindo site :.</title>
+        <link rel="stylesheet" href="style.css">
    
         <style>
             .imagemLogo{

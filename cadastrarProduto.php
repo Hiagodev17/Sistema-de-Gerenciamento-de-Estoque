@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cadastrar PRODUTOS</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <?php
@@ -21,7 +22,7 @@
             <input type="submit" value="BUSCAR">
         </form>';
             echo '<br>
-            <span class="corBranca">PRODUTOS CADASTRADOS</span>
+            <span >PRODUTOS CADASTRADOS</span>
             ';
             echo '<br>';
             echo '<table border="1">
