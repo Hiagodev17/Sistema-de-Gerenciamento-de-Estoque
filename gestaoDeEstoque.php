@@ -16,13 +16,9 @@
                 header('Location: sair.php');
                 exit();
         } else {
-            echo '<form method="post" action="buscarProdutos.php">
-            <label>Digite o nome do Produto: </label>
-            <input type="text" name="nomeProduto" size="20"><br>
-            <input type="submit" value="BUSCAR">
-        </form>';
+            
             echo '<br>
-            <span class="corBranca">GESTÃO DE ESTOQUE</span>
+            <span >GESTÃO DE ESTOQUE</span>
             ';
             
             echo '<table border="1">

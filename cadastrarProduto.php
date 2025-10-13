@@ -72,6 +72,7 @@
         }
     ?>
     <br>
+    <span>CADASTRAR PRODUTO</span>
     <form method="post" action="cadastrarBancoProduto.php">
         <label>>Nome: </label>
         <input type="text" name="nome" size="20"><br>
